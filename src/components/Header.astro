@@ -85,7 +85,7 @@ const isCurrent = (href: string) => path === href || path.startsWith(href + "/")
       </nav>
     </div>
     <div class="grid-12 items-end gap-y-6 text-[16px]">
-      <div class="col-span-2 md:col-span-3">
+      <div class="col-span-4 md:col-span-3">
         <p class="meta text-band-muted">Contact</p>
         <a href={`mailto:${site.email}`} class="mt-3 block link-underline w-fit">{site.email}</a>
         <p>{site.location}</p>
@@ -95,7 +95,7 @@ const isCurrent = (href: string) => path === href || path.startsWith(href + "/")
         <a href={site.links.linkedin} class="mt-3 block w-fit link-underline">LinkedIn</a>
         <a href={site.links.github} class="block w-fit link-underline">GitHub</a>
       </div>
-      <div class="col-span-4 md:col-span-6 md:text-right">
+      <div class="col-span-2 md:col-span-6 md:text-right">
         <p class="meta text-band-muted">Theme</p>
         <div class="mt-3"><ThemeToggle /></div>
       </div>
