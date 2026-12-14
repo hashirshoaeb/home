@@ -136,7 +136,7 @@
     Breathing room between two large side-by-side blocks (photo and text, or text and text).
     The grid gap alone is 20px, so the text block gives up extra width on the side facing
     its neighbour: .pair-start when the neighbour is on its left, .pair-end when on its right.
-    Not needed where a column is left empty (5+6 pairs). Total gap: about 40px at 768, 54px at 1024, 77px at 1440, 96px from 1680. Padding (not
+    Not needed where a column is left empty (5+6 pairs). Total gap: about 40px at 768, 54px at 1024, 77px at 1440, 90px at 1680, 96px from 1782. Padding (not
     margin) so a rule or border inside the block stops at the same edge as the text.
   */
   .pair-start {
