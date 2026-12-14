@@ -15,7 +15,7 @@ const firstCover = work[0]?.data.cover;
 
 // [image columns, meta columns] for desktop, cycling. Text and image share a top line.
 const layouts = [
-  { img: "md:col-start-7 md:col-span-6", meta: "md:col-start-1 md:col-span-6 md:row-start-1", sizes: "50vw" },
+  { img: "md:col-start-7 md:col-span-6", meta: "md:col-start-1 md:col-span-6 md:row-start-1 pair-end", sizes: "50vw" },
   { img: "md:col-start-1 md:col-span-5", meta: "md:col-start-7 md:col-span-6", sizes: "42vw" },
   { img: "md:col-start-9 md:col-span-4", meta: "md:col-start-1 md:col-span-7 md:row-start-1", sizes: "34vw" },
 ];
@@ -63,7 +63,7 @@ const layouts = [
           <div aria-hidden="true" class="absolute inset-0 bg-scrim/30" data-feature-overlay></div>
           <!-- The title takes the right half, beside the photo (below it on phones). -->
           <div class="wrap grid-12 relative h-full content-end pb-12 md:content-center md:pb-0">
-            <h2 id="work-title" class="statement col-span-4 max-w-[16ch] text-band-fg md:col-span-6 md:col-start-7" data-feature-title>
+            <h2 id="work-title" class="statement col-span-4 max-w-[16ch] text-band-fg md:col-span-6 md:col-start-7 md:pl-[calc(var(--pair-pad)+10px)] md:max-w-[calc(16ch+var(--pair-pad)+10px)]" data-feature-title>
               Agents, models and systems for safety-critical work: my projects.
             </h2>
           </div>

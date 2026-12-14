@@ -20,7 +20,7 @@ const monthYear = (d: Date) => d.toLocaleDateString("en-AU", { month: "long", ye
 
       {featured && (
       <a href={`/blog/${featured.id}`} class="group wrap grid-12 mt-10 gap-y-6">
-        <div class="col-span-4 flex flex-col justify-end md:col-span-6">
+        <div class="pair-end col-span-4 flex flex-col justify-end md:col-span-6">
           <p class="flex flex-wrap items-center gap-3 text-[16px] text-muted">
             {featured.data.tags[0] && <span class="tag">{featured.data.tags[0]}</span>}
             <span class="meta">{monthYear(featured.data.date)}</span>
