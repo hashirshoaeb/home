@@ -45,7 +45,7 @@ const aboutFacts = [
         sizes="(min-width: 768px) 50vw, 100vw"
         class="reveal col-span-4 w-full md:col-span-6"
       />
-      <div class="reveal col-span-4 grid content-start gap-8 md:col-span-6">
+      <div class="reveal pair-start col-span-4 grid content-start gap-8 md:col-span-6">
         <h2 class="title">From Swinburne to a Monash PhD</h2>
         <dl class="grid border-t border-line">
           {
@@ -174,7 +174,7 @@ const aboutFacts = [
   <!-- Focus: PDA's values list beside the build-week crowd, then CSIRO. -->
   <section aria-labelledby="focus" class="wrap pt-28 md:pt-44">
     <div class="grid-12 items-start gap-y-10">
-      <div class="col-span-4 md:col-span-6">
+      <div class="pair-end col-span-4 md:col-span-6">
         <div class="flex items-baseline justify-between border-b border-line pb-3">
           <h2 id="focus" class="title">Focus</h2>
           <p class="title text-muted">{pad(research.interests.length)}</p>
@@ -191,10 +191,10 @@ const aboutFacts = [
     <div class="grid-12 mt-16 items-start gap-y-8 md:mt-24">
       <Image src={photos.csiroPresenting.src} alt={photos.csiroPresenting.alt} widths={[600, 1000, 1400]} sizes="(min-width: 768px) 66vw, 100vw" class="reveal col-span-4 w-full md:col-span-8" />
       <!-- Title at the top and the result at the bottom, so the column spans the photo's height. -->
-      <div class="reveal col-span-4 flex flex-col gap-10 md:col-span-4 md:self-stretch md:justify-between">
+      <div class="reveal pair-start col-span-4 flex flex-col gap-10 md:col-span-4 md:self-stretch md:justify-between">
         <div class="grid gap-4">
           <h3 class="statement">Presenting at CSIRO</h3>
-          <p class="text-[21px] leading-[1.5]">Presenting a workflow diagram with my two supervisors at CSIRO Manufacturing, where I worked as a Machine Learning Engineer.</p>
+          <p class="text-pretty text-[21px] leading-[1.5]">Presenting a workflow diagram with my two supervisors at CSIRO Manufacturing, where I worked as a Machine Learning Engineer.</p>
           <a href="/work/drug-discovery-gnn" class="more"><span>Read the drug-discovery case study</span></a>
         </div>
         <div class="border-t border-line pt-4">
@@ -211,8 +211,8 @@ const aboutFacts = [
       [
         { title: "Education", rows: education.map((e) => ({ head: e.school, sub: e.degree, note: `${e.dates}. ${e.note}`, href: undefined as string | undefined })) },
         { title: "Awards", rows: awards.map((a) => ({ head: a.title, sub: a.org, note: a.note, href: "href" in a ? a.href : undefined })) },
-      ].map((block) => (
-        <div class="col-span-4 md:col-span-6">
+      ].map((block, bi) => (
+        <div class:list={["col-span-4 md:col-span-6", bi === 0 && "pair-end"]}>
           <h2 class="title">{block.title}</h2>
           <ul class="mt-6">
             {block.rows.map((r) => (
